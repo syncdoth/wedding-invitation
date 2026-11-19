@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1eee7">
+  <meta name="description" content="세현과 유민의 청첩장. 1단, 2단, 3단과 세 가지 간결한 드로잉으로 만나는 일곱 시안.">
+  <title>세현 & 유민 — Our wedding, on paper.</title>
+  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="preload" href="assets/fonts/Cormorant.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body data-design="trifold">
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="세현과 유민의 청첩장">S <i>&</i> Y</a>
+    <span class="masthead-note">OUR WEDDING, ON PAPER</span>
+    <button class="gallery-link" type="button" data-open-gallery>그림 3종 비교 <span aria-hidden="true">↗</span></button>
+  </header>
+  <nav class="collection-nav" aria-label="청첩장 접지 선택">
+    <span class="collection-label">THE COLLECTION</span>
+    <div class="design-tabs" role="tablist" aria-label="청첩장 단수">
+      <button type="button" role="tab" id="tab-single" aria-controls="panel-single" aria-selected="false" tabindex="-1" data-design="single"><strong>1단</strong><span>반투명 표지</span></button>
+      <button type="button" role="tab" id="tab-bifold" aria-controls="panel-bifold" aria-selected="false" tabindex="-1" data-design="bifold"><strong>2단</strong><span>리본 접지</span></button>
+      <button type="button" role="tab" id="tab-trifold" aria-controls="panel-trifold" aria-selected="true" tabindex="0" data-design="trifold"><strong>3단</strong><span>상하 아치 접지</span></button>
+    </div>
+    <span class="collection-count">1 + 3 + 3 <i>＝</i> 7 DESIGNS</span>
+  </nav>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow"><span aria-hidden="true">✳</span> APRIL 03, 2027</p>
+      <h1 id="title">An open <br><em>heart.</em></h1>
+      <p class="couple">세현 <i>&</i> 유민</p>
+      <p class="intro-copy" id="intro-copy">위로 한 번, 아래로 한 번.<br>포개진 마음 사이로 전하는 초대.</p>
+      <div class="event-note"><p>2027년 4월 3일 토요일 · 낮 12시</p><a href="https://map.naver.com/p/entry/place/1816325730" target="_blank" rel="noopener">보넬리가든 ↗</a></div>
+      <fieldset class="drawing-picker" id="drawing-picker">
+        <legend><span>PORTRAIT STYLE</span><span>그림은 따로 골라보세요</span></legend>
+        <div class="drawing-options">
+          <button type="button" data-drawing="1" aria-pressed="true"><span class="drawing-thumb"><img src="assets/portraits/simple/01-minimal-line.png" alt="" width="64" height="84"></span><span><small>A</small> 최소 선화</span></button>
+          <button type="button" data-drawing="2" aria-pressed="false"><span class="drawing-thumb"><img src="assets/portraits/simple/02-flat-shapes.png" alt="" width="64" height="84"></span><span><small>B</small> 단순 색면</span></button>
+          <button type="button" data-drawing="3" aria-pressed="false"><span class="drawing-thumb"><img src="assets/portraits/simple/03-soft-doodle.png" alt="" width="64" height="84"></span><span><small>C</small> 작은 캐릭터</span></button>
+        </div>
+        <p id="drawing-selection" class="drawing-selection" aria-live="polite">A · 꼭 필요한 윤곽선만 남긴 그림</p>
+      </fieldset>
+      <p class="single-note" id="single-note" hidden>사진 카드 위에 포개진 반투명 표지.<br>작은 황동 핀을 중심으로 열어보세요.</p>
+      <p class="combination"><span id="combination-number">05</span><span class="combination-rule"></span><span id="combination-label">3단 × 최소 선화</span><span class="combination-total">/ 7</span></p>
+    </section>
+    <section class="preview" aria-label="청첩장 미리보기">
+      <div id="panel-single" class="design-panel" role="tabpanel" aria-labelledby="tab-single" tabindex="0" hidden><div class="stage vellum-stage" id="stage" data-view="closed"><div class="stage-caption"><span class="dot"></span> PAPER PREVIEW <span class="caption-line"></span> 100 × 150 mm</div><div class="vellum-envelope" aria-hidden="true"><span class="envelope-crease"></span><span class="envelope-writing">For you,<br>with love.</span><span class="envelope-initials">S & Y</span></div><div class="card-wrap"><div class="card-base"><img class="photo-layer" src="assets/couple.jpg" alt="오래된 나무문 앞에서 손을 잡고 걷는 두 사람" width="400" height="600"><img class="back-layer" src="assets/back.svg" alt="2027년 4월 3일 토요일 낮 12시. 보넬리가든, 서울 서초구 샘마루길 11." width="400" height="600"></div><button class="vellum" id="vellum" aria-label="반투명 표지 열기" aria-expanded="false"><img src="assets/overlay.svg" alt="The wedding of Sehyeon and Yumin. 세현, 유민. 2027년 4월 3일, 보넬리가든." width="400" height="600" draggable="false"></button><div class="brass-pin" aria-hidden="true"></div></div><div class="touch-hint">↗ <span>표지를 눌러 열어보세요</span></div></div></div>
+      <div class="design-panel" role="tabpanel" id="panel-bifold" aria-labelledby="tab-bifold" tabindex="0" hidden>
+        <div class="stage bifold-stage" data-view="closed">
+          <div class="stage-caption"><span class="dot"></span> TWO PANELS <span class="caption-line"></span> 접었을 때 180 × 90 mm · 제안</div>
+          <div class="envelope bifold-envelope" aria-hidden="true"><span>Especially <i>for you.</i></span></div>
+          <button class="bifold-book paper-action" id="bifold-book" type="button" aria-label="2단 청첩장 리본 풀기" aria-expanded="false">
+            <span class="bifold-inside paper-face">
+              <span class="bifold-calendar"><span>Save <i>the</i> date</span><strong>04·03</strong><span class="calendar-year">SATURDAY, 2027</span><span class="calendar-event">낮 12시<br>보넬리가든</span></span>
+              <img class="bifold-portrait portrait-art" src="assets/portraits/simple/01-minimal-line.png" width="130" height="180" alt="세현과 유민의 최소 선화" draggable="false">
+              <span class="bifold-letter"><span class="bifold-korean-names">세현 <i>&</i> 유민</span><span>서로의 손을 잡고<br>걸어온 시간 위에<br>평생이라는 약속을 더합니다.<br><br>봄빛이 머무는 정원에서<br>저희의 시작을 함께해 주세요.</span><small>서울 서초구 샘마루길 11</small></span>
+            </span>
+            <span class="bifold-cover">
+              <span class="bifold-cover-front paper-face"><span class="cover-date-note">Saturday 3rd<br>April, 2027</span><span class="cover-request">Request the honor of your presence<br>at our wedding celebration.</span><span class="big-lettering">SEHYEON<em>and</em>YUMIN</span><span class="lettering-rules" aria-hidden="true"></span></span>
+              <span class="bifold-cover-back paper-face"><img src="assets/couple.jpg" width="500" height="250" alt="2단 카드 안쪽 윗면에 가로로 배치한 두 사람의 사진" draggable="false"><span>Every step, <i>with you.</i></span></span>
+            </span>
+            <span class="ribbon-wrap" aria-hidden="true"><span class="ribbon-band"></span><span class="ribbon-tag">To our<br><i>dearest</i><small>S & Y</small></span><svg class="ribbon-bow" viewBox="0 0 220 180"><defs><linearGradient id="satin" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e6e2d9"/><stop offset=".35" stop-color="#fffef9"/><stop offset=".6" stop-color="#e6e2d9"/><stop offset="1" stop-color="#fffefa"/></linearGradient></defs><path d="M105 76C72 72 5 2 14 41C20 83 72 98 108 83C126 55 179 2 195 24C216 64 151 84 112 83" fill="none" stroke="#b5b1a733" stroke-width="12"/><path d="M105 73C72 69 5 -1 14 38C20 80 72 95 108 80C126 52 179 -1 195 21C216 61 151 81 112 80" fill="none" stroke="url(#satin)" stroke-width="9"/><path d="M106 82C90 105 99 145 67 167L56 161C88 132 83 102 106 77M115 80C129 108 151 137 158 167L170 160C162 120 135 95 115 80" fill="url(#satin)"/><circle cx="110" cy="80" r="8" fill="url(#satin)" stroke="#d2cdc0" stroke-width="1"/></svg></span>
+          </button>
+          <p class="touch-hint">리본을 풀고, 위로 한 번 펼쳐보세요 ↗</p>
+        </div>
+      </div>
+      <div class="design-panel" role="tabpanel" id="panel-trifold" aria-labelledby="tab-trifold" tabindex="0">
+        <div class="stage trifold-stage" data-view="closed">
+          <div class="stage-caption"><span class="dot"></span> THREE PANELS <span class="caption-line"></span> 접었을 때 150 × 100 mm · 제안</div>
+          <div class="envelope trifold-envelope" aria-hidden="true"><span>Sehyeon <i>&</i> Yumin</span></div>
+          <button class="trifold-book paper-action" id="trifold-book" type="button" aria-label="3단 청첩장 위 덮개 열기" aria-expanded="false">
+            <span class="trifold-center paper-face"><span class="tri-center-heading">WE ARE GETTING MARRIED</span><img class="trifold-portrait portrait-art" src="assets/portraits/simple/01-minimal-line.png" width="155" height="190" alt="세현과 유민의 최소 선화" draggable="false"><span class="trifold-letter"><span class="tri-korean-names">세현 <i>&</i> 유민</span><span>서로의 손을 잡고 걸어온 시간 위에<br>이제 평생이라는 약속을 더합니다.<br><br>봄빛이 머무는 정원에서<br>저희 두 사람의 시작을<br>함께해 주세요.</span><small>2027. 04. 03. SAT · 12:00</small></span></span>
+            <span class="tri-flap tri-bottom">
+              <span class="tri-face tri-bottom-front"><span class="bottom-cover-copy">A day to <i>remember.</i></span><span class="bottom-cover-date">APRIL THIRD, 2027</span></span>
+              <span class="tri-face tri-bottom-back"><span class="tri-bottom-date"><i>April</i><b>03</b><span>2027 · SATURDAY · 12:00</span></span><span class="tri-bottom-venue">보넬리가든<small>서울 서초구 샘마루길 11</small></span></span>
+            </span>
+            <span class="tri-flap tri-top">
+              <span class="tri-face tri-top-front"><span class="tri-monogram">S<i>&</i>Y</span><span class="tri-front-sub">THE <i>Wedding</i> OF</span><span class="tri-front-names">SEHYEON <i>&</i> YUMIN</span><span class="pearl-clasp" aria-hidden="true"></span></span>
+              <span class="tri-face tri-top-back"><img class="trifold-photo" src="assets/couple.jpg" width="420" height="185" alt="3단 카드 안쪽 위 아치에 담은 함께 걷는 두 사람" draggable="false"><span>Our story, <i>so far.</i></span></span>
+            </span>
+          </button>
+          <p class="touch-hint">위를 열고, 아래를 펼쳐보세요 ↗</p>
+        </div>
+      </div>
+      <div class="preview-bottom"><div class="view-switch" role="group" aria-label="청첩장 펼치는 단계"><button type="button" data-step="0" aria-pressed="true">접힌 모습</button><button type="button" data-step="1" aria-pressed="false">위 열기</button><button type="button" data-step="2" aria-pressed="false">아래도 펼치기</button></div><p id="view-description" class="view-description" aria-live="polite">위아래 두 곡선이 겹쳐 닫힌 세 면의 청첩장</p><button type="button" class="detail-link" id="detail-link">안쪽 내용 크게 보기 ↗</button></div>
+    </section>
+  </main>
+  <footer class="footer"><div><p id="material-note">3단 · 상하 아치 접지 · 그림 A</p><p class="production-note">디자인 비교용 시안 · 인쇄용 칼선·접지선·종이 사양은 별도 확정</p></div><div class="footer-links"><a id="reference-link" href="https://www.instagram.com/p/DZyrg-xkZr2/" target="_blank" rel="noopener">구성 레퍼런스 ↗</a><a id="pdf-link" href="output/pdf/print-layers.pdf" download hidden>1단 시안 PDF ↓</a><a id="test-print-link" href="output/pdf/a4-test-print.pdf" download hidden>A4 시험 출력 ↓</a></div></footer>
+  <dialog class="art-dialog" id="art-dialog" aria-labelledby="art-title"><div class="dialog-header"><div><p class="eyebrow">LESS DETAIL, MORE US</p><h2 id="art-title">간결하게 남긴 두 사람.</h2></div><button type="button" class="close-dialog" aria-label="그림 비교 닫기">×</button></div><p class="dialog-note">2단과 3단에 적용할 그림을 골라보세요. 옷 주름·얼굴 묘사를 덜어낸 세 가지 드로잉입니다.</p><div class="art-grid">
+    <figure><div class="art-paper"><img src="assets/portraits/simple/01-minimal-line.png" alt="필요한 윤곽선만 남긴 최소 선화" width="1024" height="1536" loading="lazy"></div><figcaption><span>A · 최소 선화</span><i>Minimal line</i></figcaption><div class="art-actions"><button type="button" data-choose-drawing="1">이 그림 사용</button><a href="assets/portraits/simple/01-minimal-line.png" download>PNG 저장 ↓</a></div></figure>
+    <figure><div class="art-paper"><img src="assets/portraits/simple/02-flat-shapes.png" alt="얼굴 묘사 없이 큰 색면으로 그린 두 사람" width="1024" height="1536" loading="lazy"></div><figcaption><span>B · 단순 색면</span><i>Simple shapes</i></figcaption><div class="art-actions"><button type="button" data-choose-drawing="2">이 그림 사용</button><a href="assets/portraits/simple/02-flat-shapes.png" download>PNG 저장 ↓</a></div></figure>
+    <figure><div class="art-paper"><img src="assets/portraits/simple/03-soft-doodle.png" alt="둥근 선과 작은 표정으로 그린 두 사람" width="1024" height="1536" loading="lazy"></div><figcaption><span>C · 작은 캐릭터</span><i>Little doodle</i></figcaption><div class="art-actions"><button type="button" data-choose-drawing="3">이 그림 사용</button><a href="assets/portraits/simple/03-soft-doodle.png" download>PNG 저장 ↓</a></div></figure>
+  </div></dialog>
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-header"><h2 id="detail-title">초대하는 마음</h2><button type="button" class="close-dialog" aria-label="안쪽 내용 닫기">×</button></div><div class="detail-card"><p class="detail-script">The beginning of<br>our forever</p><img class="portrait-art" src="assets/portraits/simple/01-minimal-line.png" width="240" height="330" alt="세현과 유민의 최소 선화"><p class="detail-names">세현 <i>&</i> 유민</p><p class="detail-poem">서로의 손을 잡고 걸어온 시간 위에<br>이제 평생이라는 약속을 더하려 합니다.<br><br>봄빛이 머무는 정원에서<br>저희 두 사람의 시작을 함께해 주세요.</p><p class="detail-event">2027년 4월 3일 토요일 · 낮 12시<br><strong>보넬리가든</strong><span>서울 서초구 샘마루길 11</span></p><a class="map-link" href="https://map.naver.com/p/entry/place/1816325730" target="_blank" rel="noopener">네이버 지도로 보기 ↗</a></div></dialog>
+  <noscript><p class="noscript-note">시안을 바꾸고 종이를 펼치려면 JavaScript를 켜주세요.</p></noscript>
+  <script src="app.js?v=5"></script>
+</body>
+</html>
