@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:title" content="초대장">
+  <title>초대장</title>
+  <script>
+    const source = new URL(location.href);
+    const destination = new URL("https://april-letter-sy27.vercel.app/i/");
+    const entry = source.pathname.match(/\/i\/([a-z]+)\/(?:index\.html)?$/);
+    if (entry) destination.pathname += entry[1] + "/";
+    for (const option of ["design", "share"]) {
+      if (source.searchParams.has(option)) destination.searchParams.set(option, source.searchParams.get(option));
+    }
+    destination.hash = source.hash;
+    history.replaceState(null, "", source.pathname);
+    location.replace(destination.href);
+  </script>
+</head>
+<body><p>초대장을 여는 중입니다.</p><noscript>받으신 링크를 자바스크립트가 켜진 브라우저에서 열어 주세요.</noscript></body>
+</html>

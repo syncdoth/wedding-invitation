@@ -8,8 +8,10 @@
   <meta property="og:title" content="초대장">
   <title>초대장</title>
   <script>
-    const destination = new URL("https://april-letter-sy27.vercel.app/i/");
     const source = new URL(location.href);
+    const destination = new URL("https://april-letter-sy27.vercel.app/i/");
+    const entry = source.pathname.match(/\/i\/([a-z]+)\/(?:index\.html)?$/);
+    if (entry) destination.pathname += entry[1] + "/";
     for (const option of ["design", "share"]) {
       if (source.searchParams.has(option)) destination.searchParams.set(option, source.searchParams.get(option));
     }
